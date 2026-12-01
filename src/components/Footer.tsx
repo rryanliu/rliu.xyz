@@ -149,25 +149,6 @@ export default function Footer() {
                             }
                         />
                     </a>
-                    {/* Goodreads Icon 
-                    <a
-                        href="https://www.goodreads.com/handsinmyhead"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={hovered === 'goodreads' ? hoverStyle : defaultStyle}
-                        onMouseEnter={() => setHovered('goodreads')}
-                        onMouseLeave={() => setHovered('')}
-                    >
-                        <Image
-                            src="/icons/goodreads.svg"
-                            alt="Goodreads"
-                            width={30}
-                            height={30}
-                            style={
-                                hovered === 'goodreads' ? imageHoverStyle : imageDefaultStyle
-                            }
-                        />
-                    </a> */}
                 </div>
             </div>
         </footer>
