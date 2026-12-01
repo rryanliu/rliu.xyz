@@ -6,7 +6,7 @@ const experience = [
     { company: "Juxta Technologies", team: "Hospital logistics", logo: "juxta" },
     { company: "Northwestern University", team: "Computer science teaching", logo: "northwestern" },
     { company: "Amazon", team: "Customer support infrastructure", logo: "amazon" },
-    { company: "Databricks", team: "Developer tooling", logo: "databricks" },
+    { company: "Databricks", team: "Jsonnet evaluator and toolchain", logo: "databricks" },
     { company: "DRW Holdings", team: "Core C++ · Incoming", logo: "drw" },
 ];
 
@@ -74,14 +74,10 @@ const AboutPage = () => {
 
             <section className="skills-expertise mb-8">
                 <h2 className="text-3xl font-semibold mb-3">
-                    Skills and Expertise
+                    Skills
                 </h2>
                 <p className="text-lg leading-relaxed">
-                    My technical expertise includes programming in Python,
-                    JavaScript, C++, and TypeScript, as well as working with
-                    frameworks and tools like React, TensorFlow, Docker, and
-                    TailwindCSS. I excel in building efficient systems,
-                    optimizing workflows, and crafting scalable solutions.
+                    C++ and Rust
                 </p>
             </section>
 
