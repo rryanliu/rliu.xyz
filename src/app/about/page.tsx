@@ -1,5 +1,14 @@
 import React from "react";
+import Image from "next/image";
 import AchievementsCarousel from "@/components/AchievementsCarousel";
+
+const experience = [
+    { company: "Juxta Technologies", team: "Hospital logistics", logo: "juxta" },
+    { company: "Northwestern University", team: "Computer science teaching", logo: "northwestern" },
+    { company: "Amazon", team: "Customer support infrastructure", logo: "amazon" },
+    { company: "Databricks", team: "Developer tooling", logo: "databricks" },
+    { company: "DRW Holdings", team: "Core C++ · Incoming", logo: "drw" },
+];
 
 const AboutPage = () => {
     return (
@@ -26,18 +35,41 @@ const AboutPage = () => {
                 <AchievementsCarousel />
             </section>
 
-            <section className="professional-journey mb-8">
-                <h2 className="text-3xl font-semibold mb-3">
-                    Professional Journey
+            <section className="professional-journey mb-8" aria-labelledby="experience-heading">
+                <h2 id="experience-heading" className="text-3xl font-semibold mb-4">
+                    Experience
                 </h2>
-                <p className="text-lg leading-relaxed">
-                    I am currently working at Juxta Technologies,
-                    a health-tech startup where I lead the development of
-                    advanced analytics. Additionally, I have contributed
-                    to cutting-edge research at the Northwestern AI and Security
-                    Lab and worked on high-speed data transfer systems at the
-                    International Center for Advanced Internet Research.
-                </p>
+                <div
+                    className="overflow-x-auto pb-3 pt-1 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2"
+                    tabIndex={0}
+                    role="region"
+                    aria-label="Experience timeline, earliest to latest"
+                >
+                    <ol role="list" className="grid min-w-[46rem] grid-cols-5 border-t border-current pt-4">
+                        {experience.map(({ company, team, logo }) => (
+                            <li
+                                key={company}
+                                className="relative pr-3 before:absolute before:-top-5 before:left-0 before:h-2 before:w-2 before:rounded-full before:bg-current"
+                            >
+                                <div className="mb-2 flex h-11 w-16 items-center justify-center rounded-md border border-neutral-200 bg-white">
+                                    <Image
+                                        src={`/experience/${logo}.png`}
+                                        alt=""
+                                        width={56}
+                                        height={32}
+                                        className="h-8 w-14 object-contain"
+                                    />
+                                </div>
+                                <p className="text-sm font-semibold text-neutral-900 [@media(prefers-color-scheme:dark)]:text-neutral-100">
+                                    {company}
+                                </p>
+                                <p className="mt-1 text-sm text-neutral-600 [@media(prefers-color-scheme:dark)]:text-neutral-400">
+                                    {team}
+                                </p>
+                            </li>
+                        ))}
+                    </ol>
+                </div>
             </section>
 
             <section className="skills-expertise mb-8">

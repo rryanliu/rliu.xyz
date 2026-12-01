@@ -8,7 +8,10 @@ export default function BlogIndex() {
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-16">
-      <h1 className="text-3xl font-semibold">Blog</h1>
+      <div className="flex items-baseline justify-between gap-4">
+        <h1 className="text-3xl font-semibold">Blog</h1>
+        <Link href="/about" className="text-sm underline underline-offset-4">About</Link>
+      </div>
 
       <div className="mt-10 space-y-8">
         {posts.map((p) => (
